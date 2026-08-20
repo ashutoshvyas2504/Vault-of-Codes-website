@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>VaultofCodes | Learn. Build. Launch.</title>
+  <meta
+    name="description"
+    content="VaultofCodes is a modern EdTech, Software Products and SaaS company helping students learn technology, build real projects and launch their careers."
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-container">
+      <a href="#home" class="brand">
+        <span class="brand-mark">V</span>
+        <span>VaultofCodes</span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Main Navigation">
+        <a href="#home" class="nav-link is-active">Home</a>
+        <a href="#programs" class="nav-link">Programs</a>
+        <a href="#software" class="nav-link">Software</a>
+        <a href="#what" class="nav-link">About</a>
+        <a href="#" class="nav-link dummy-action">Career</a>
+        <a href="#free-tests" class="nav-link">Free Tests</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#" class="login-btn dummy-action">Login</a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open mobile menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= MAIN ================= -->
+  <main>
+
+    <!-- ================= HERO ================= -->
+    <section id="home" class="hero section">
+      <div class="hero-bg" aria-hidden="true">
+        <canvas id="particleCanvas" class="particle-canvas"></canvas>
+        <div class="aurora aurora-one"></div>
+        <div class="aurora aurora-two"></div>
+        <div class="aurora aurora-three"></div>
+        <div class="mesh-grid"></div>
+        <div class="lightfall" id="lightfall"></div>
+      </div>
+
+      <div class="container hero-layout">
+        <div class="hero-content reveal">
+          
+
+          <h1>
+            Learn. Build. Launch.
+            <span class="gradient-text">With VaultofCodes.</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Where
+            <span id="typingWord" class="typing-word">Technology Education</span>
+            meets software innovation. We train students, run internships and workshops,
+            and build SaaS products for the future.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#programs" class="btn btn-primary magnetic">
+              Explore Programs
+              <span>→</span>
+            </a>
+
+            <a href="#software" class="btn btn-secondary magnetic">
+              Explore Software
+              <span>↗</span>
+            </a>
+          </div>
+
+          <div class="hero-metrics">
+            <div>
+              <strong>50K+</strong>
+              <span>Students</span>
+            </div>
+            <div>
+              <strong>100+</strong>
+              <span>Programs</span>
+            </div>
+            <div>
+              <strong>10K+</strong>
+              <span>Projects</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" data-parallax="0.06">
+          <div class="floating-chip chip-one">AI Learning</div>
+          <div class="floating-chip chip-two">Live SaaS</div>
+          <div class="floating-chip chip-three">Internships</div>
+
+          <div class="command-window reveal tilt-card">
+            <div class="window-bar">
+              <div class="window-dots">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <p>vaultofcodes.platform</p>
+            </div>
+
+            <div class="terminal-lines">
+              <p><span>$</span> voc.init()</p>
+              <p><span>✓</span> Loading education engine...</p>
+              <p><span>✓</span> Connecting software ecosystem...</p>
+              <p><span>✓</span> Launching SaaS products...</p>
+            </div>
+
+            <div class="module-grid">
+              <div class="module-card">
+                <span>01</span>
+                <strong>Learn</strong>
+                <p>Courses, workshops, tests</p>
+              </div>
+
+              <div class="module-card">
+                <span>02</span>
+                <strong>Build</strong>
+                <p>Projects, internships, labs</p>
+              </div>
+
+              <div class="module-card">
+                <span>03</span>
+                <strong>Launch</strong>
+                <p>Career, hiring, SaaS tools</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="orbit-card">
+            <div class="orbit-ring"></div>
+            <div class="orbit-center">VOC</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MARQUEE ================= -->
+    <section class="logo-strip" aria-label="VaultofCodes capabilities">
+      <div class="marquee">
+        <div class="marquee-track">
+          <span>Technology Education</span>
+          <span>Training</span>
+          <span>Internships</span>
+          <span>Workshops</span>
+          <span>Software Products</span>
+          <span>SaaS Platforms</span>
+          <span>Student Community</span>
+          <span>Real Projects</span>
+
+          <span>Technology Education</span>
+          <span>Training</span>
+          <span>Internships</span>
+          <span>Workshops</span>
+          <span>Software Products</span>
+          <span>SaaS Platforms</span>
+          <span>Student Community</span>
+          <span>Real Projects</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= WHAT WE DO ================= -->
+    <section id="what" class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-label">What We Do</span>
+          <h2>Technology education meets product innovation.</h2>
+          <p>
+            VaultofCodes works across learning, internships, software products and SaaS platforms.
+            We are built like a modern technology startup, not a traditional coaching institute.
+          </p>
+        </div>
+
+        <div class="domain-grid">
+          <article class="domain-card reveal tilt-card">
+            <div class="domain-icon">🎓</div>
+            <h3>EdTech & Training</h3>
+            <p>
+              Practical technology programs, live workshops, internship experiences and
+              skill-building resources for students and early professionals.
+            </p>
+
+            <ul>
+              <li>Practical technology education</li>
+              <li>Workshops and bootcamps</li>
+              <li>Internship-based learning</li>
+              <li>Project-first curriculum</li>
+            </ul>
+          </article>
+
+          <article class="domain-card reveal tilt-card" style="--delay: .12s">
+            <div class="domain-icon">⚙️</div>
+            <h3>Software & SaaS</h3>
+            <p>
+              Technology-first products designed to solve real problems in education,
+              verification, hiring, student analytics and career development.
+            </p>
+
+            <ul>
+              <li>Certificate verification tools</li>
+              <li>Career intelligence platforms</li>
+              <li>Hiring and internship products</li>
+              <li>Scalable SaaS systems</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FEATURED PROGRAMS ================= -->
+    <section id="programs" class="section programs-section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-label">Featured Programs</span>
+          <h2>Learn skills that feel useful from day one.</h2>
+          <p>
+            Dummy program data is used here. The actual programs can be replaced later by the internal team.
+          </p>
+        </div>
+
+        <div class="program-filters reveal">
+          <button class="filter-btn is-active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="dev">Development</button>
+          <button class="filter-btn" data-filter="ai">AI</button>
+          <button class="filter-btn" data-filter="security">Security</button>
+          <button class="filter-btn" data-filter="data">Data</button>
+        </div>
+
+        <div class="program-grid">
+          <article class="program-card reveal tilt-card" data-category="dev">
+            <div class="program-icon">🌐</div>
+            <span class="program-level">Beginner to Advanced</span>
+            <h3>Web Development</h3>
+            <p>Build responsive websites, modern interfaces and production-ready web apps.</p>
+            <div class="tag-list">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>React</span>
+            </div>
+            <div class="card-footer">
+              <small>8 Weeks</small>
+              <a href="#" class="card-action dummy-action">View Program</a>
+            </div>
+          </article>
+
+          <article class="program-card reveal tilt-card" data-category="dev">
+            <div class="program-icon">🐍</div>
+            <span class="program-level">Career Track</span>
+            <h3>Python Programming</h3>
+            <p>Master Python fundamentals, automation, APIs and backend development basics.</p>
+            <div class="tag-list">
+              <span>Python</span>
+              <span>APIs</span>
+              <span>Django</span>
+              <span>Automation</span>
+            </div>
+            <div class="card-footer">
+              <small>6 Weeks</small>
+              <a href="#" class="card-action dummy-action">View Program</a>
+            </div>
+          </article>
+
+          <article class="program-card reveal tilt-card" data-category="ai">
+            <div class="program-icon">🤖</div>
+            <span class="program-level">Modern AI</span>
+            <h3>AI & Prompt Engineering</h3>
+            <p>Learn AI tools, prompt design, automation workflows and practical AI usage.</p>
+            <div class="tag-list">
+              <span>AI Tools</span>
+              <span>Prompts</span>
+              <span>LLMs</span>
+              <span>Automation</span>
+            </div>
+            <div class="card-footer">
+              <small>4 Weeks</small>
+              <a href="#" class="card-action dummy-action">View Program</a>
+            </div>
+          </article>
+
+          <article class="program-card reveal tilt-card" data-category="security">
+            <div class="program-icon">🛡️</div>
+            <span class="program-level">Security Track</span>
+            <h3>Cybersecurity</h3>
+            <p>Understand security concepts, threat models, network security and defense basics.</p>
+            <div class="tag-list">
+              <span>Networking</span>
+              <span>Security</span>
+              <span>Tools</span>
+              <span>Labs</span>
+            </div>
+            <div class="card-footer">
+              <small>7 Weeks</small>
+              <a href="#" class="card-action dummy-action">View Program</a>
+            </div>
+          </article>
+
+          <article class="program-card reveal tilt-card" data-category="security">
+            <div class="program-icon">🧪</div>
+            <span class="program-level">Hands-on</span>
+            <h3>Ethical Hacking</h3>
+            <p>Practice ethical hacking concepts through guided labs and responsible learning.</p>
+            <div class="tag-list">
+              <span>Linux</span>
+              <span>Testing</span>
+              <span>OWASP</span>
+              <span>Reports</span>
+            </div>
+            <div class="card-footer">
+              <small>5 Weeks</small>
+              <a href="#" class="card-action dummy-action">View Program</a>
+            </div>
+          </article>
+
+          <article class="program-card reveal tilt-card" data-category="data">
+            <div class="program-icon">📊</div>
+            <span class="program-level">Data Track</span>
+            <h3>Data Analytics</h3>
+            <p>Learn dashboards, spreadsheets, SQL, analytics thinking and data storytelling.</p>
+            <div class="tag-list">
+              <span>SQL</span>
+              <span>Excel</span>
+              <span>BI</span>
+              <span>Charts</span>
+            </div>
+            <div class="card-footer">
+              <small>6 Weeks</small>
+              <a href="#" class="card-action dummy-action">View Program</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SOFTWARE & SAAS ================= -->
+    <section id="software" class="section software-section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-label">Software & SaaS</span>
+          <h2>Not just learning. A complete software ecosystem.</h2>
+          <p>
+            VaultofCodes also builds SaaS platforms and technology products for verification,
+            careers, hiring and student intelligence.
+          </p>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card reveal tilt-card">
+            <div class="product-top">
+              <span class="product-category">Credential SaaS</span>
+              <span class="product-icon">✅</span>
+            </div>
+            <h3>VaultVerify</h3>
+            <p>
+              Certificate and credential verification platform for students, institutions and companies.
+            </p>
+            <div class="benefit-box">
+              Key benefit: Instant trusted verification.
+            </div>
+            <a href="#" class="product-link dummy-action">Explore Product →</a>
+          </article>
+
+          <article class="product-card reveal tilt-card" style="--delay: .08s">
+            <div class="product-top">
+              <span class="product-category">Career SaaS</span>
+              <span class="product-icon">🚀</span>
+            </div>
+            <h3>VaultCareer</h3>
+            <p>
+              Career guidance and student intelligence platform for learning paths and skill growth.
+            </p>
+            <div class="benefit-box">
+              Key benefit: Personalized career direction.
+            </div>
+            <a href="#" class="product-link dummy-action">Explore Product →</a>
+          </article>
+
+          <article class="product-card reveal tilt-card" style="--delay: .16s">
+            <div class="product-top">
+              <span class="product-category">Hiring Platform</span>
+              <span class="product-icon">💼</span>
+            </div>
+            <h3>VaultHire</h3>
+            <p>
+              Internship and recruitment management platform for companies and student communities.
+            </p>
+            <div class="benefit-box">
+              Key benefit: Smarter hiring workflows.
+            </div>
+            <a href="#" class="product-link dummy-action">Explore Product →</a>
+          </article>
+
+          <article class="product-card reveal tilt-card" style="--delay: .24s">
+            <div class="product-top">
+              <span class="product-category">Learning Labs</span>
+              <span class="product-icon">🧠</span>
+            </div>
+            <h3>VaultLabs</h3>
+            <p>
+              Browser-based project labs where learners can practice, submit and improve real projects.
+            </p>
+            <div class="benefit-box">
+              Key benefit: Practice without setup barriers.
+            </div>
+            <a href="#" class="product-link dummy-action">Explore Product →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= WHY VAULTOFCODES ================= -->
+    <section id="why" class="section why-section">
+      <div class="container why-grid">
+        <div class="why-copy reveal">
+          <span class="section-label">Why VaultofCodes?</span>
+          <h2>Built for people who want to actually build.</h2>
+          <p>
+            Our approach combines practical learning, real-world execution and technology-first product thinking.
+            Students learn by creating, testing, improving and launching.
+          </p>
+
+          <a href="#programs" class="btn btn-primary magnetic">
+            Start Learning
+            <span>→</span>
+          </a>
+        </div>
+
+        <div class="why-cards">
+          <article class="why-card reveal">
+            <span>01</span>
+            <h3>Practical Learning</h3>
+            <p>Programs focus on projects, workflows and hands-on execution.</p>
+          </article>
+
+          <article class="why-card reveal" style="--delay: .08s">
+            <span>02</span>
+            <h3>Industry Skills</h3>
+            <p>Learn technologies and habits that match real workplace expectations.</p>
+          </article>
+
+          <article class="why-card reveal" style="--delay: .16s">
+            <span>03</span>
+            <h3>Real Projects</h3>
+            <p>Build portfolio-ready work instead of only watching lectures.</p>
+          </article>
+
+          <article class="why-card reveal" style="--delay: .24s">
+            <span>04</span>
+            <h3>Software Innovation</h3>
+            <p>Experience an ecosystem that combines EdTech with SaaS products.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= STATISTICS ================= -->
+    <section id="stats" class="stats-section">
+      <div class="container stats-grid">
+        <div class="stat-card reveal">
+          <strong>
+            <span data-counter="50" data-suffix="K+">0</span>
+          </strong>
+          <p>Students Reached</p>
+        </div>
+
+        <div class="stat-card reveal" style="--delay: .08s">
+          <strong>
+            <span data-counter="100" data-suffix="+">0</span>
+          </strong>
+          <p>Programs & Modules</p>
+        </div>
+
+        <div class="stat-card reveal" style="--delay: .16s">
+          <strong>
+            <span data-counter="10" data-suffix="K+">0</span>
+          </strong>
+          <p>Projects Built</p>
+        </div>
+
+        <div class="stat-card reveal" style="--delay: .24s">
+          <strong>
+            <span data-counter="50" data-suffix="+">0</span>
+          </strong>
+          <p>Workshops Hosted</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= HOW IT WORKS ================= -->
+    <section id="how" class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-label">How It Works</span>
+          <h2>A simple journey from curiosity to career.</h2>
+          <p>
+            Discover a path, learn the skills, build real work and launch into opportunities.
+          </p>
+        </div>
+
+        <div class="journey">
+          <article class="journey-step reveal">
+            <div class="step-number">01</div>
+            <h3>Discover</h3>
+            <p>Explore programs, free tests, learning paths and product experiences.</p>
+          </article>
+
+          <article class="journey-step reveal" style="--delay: .1s">
+            <div class="step-number">02</div>
+            <h3>Learn</h3>
+            <p>Join practical training, workshops and guided technology sessions.</p>
+          </article>
+
+          <article class="journey-step reveal" style="--delay: .2s">
+            <div class="step-number">03</div>
+            <h3>Build</h3>
+            <p>Create projects, complete tasks and practice inside real-world workflows.</p>
+          </article>
+
+          <article class="journey-step reveal" style="--delay: .3s">
+            <div class="step-number">04</div>
+            <h3>Launch</h3>
+            <p>Use your portfolio, skills and confidence to move toward internships or jobs.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= COMMUNITY ================= -->
+    <section id="community" class="section community-section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-label">Student Community</span>
+          <h2>A learning ecosystem powered by builders.</h2>
+          <p>
+            Students, mentors and creators come together to learn, collaborate and build practical technology projects.
+          </p>
+        </div>
+
+        <div class="community-grid">
+          <article class="community-highlight reveal">
+            <div class="avatar-stack">
+              <span>AR</span>
+              <span>DK</span>
+              <span>SP</span>
+              <span>MJ</span>
+            </div>
+
+            <h3>Thousands of students learning together.</h3>
+            <p>
+              Dummy community content showing achievements, project submissions, peer discussions,
+              workshop participation and learning milestones.
+            </p>
+
+            <div class="community-pills">
+              <span>Project Reviews</span>
+              <span>Live Workshops</span>
+              <span>Mentor Support</span>
+              <span>Career Guidance</span>
+            </div>
+          </article>
+
+          <div class="testimonial-list">
+            <article class="testimonial reveal">
+              <div class="stars">★★★★★</div>
+              <p>
+                “VaultofCodes helped me move from tutorials to real projects. The learning flow feels modern and practical.”
+              </p>
+              <div class="person">
+                <span>AK</span>
+                <div>
+                  <strong>Ananya Kapoor</strong>
+                  <small>Web Development Student</small>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial reveal" style="--delay: .12s">
+              <div class="stars">★★★★★</div>
+              <p>
+                “The platform feels like a tech product, not a basic course website. I loved the project-first approach.”
+              </p>
+              <div class="person">
+                <span>RV</span>
+                <div>
+                  <strong>Rohan Verma</strong>
+                  <small>Python Learner</small>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="skill-marquee reveal">
+          <div class="skill-track">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>React</span>
+            <span>Python</span>
+            <span>AI Tools</span>
+            <span>Cybersecurity</span>
+            <span>SaaS</span>
+            <span>APIs</span>
+            <span>Projects</span>
+
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>React</span>
+            <span>Python</span>
+            <span>AI Tools</span>
+            <span>Cybersecurity</span>
+            <span>SaaS</span>
+            <span>APIs</span>
+            <span>Projects</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FREE TESTS ================= -->
+    <section id="free-tests" class="section tests-section">
+      <div class="container tests-card reveal">
+        <div>
+          <span class="section-label">Free Tests</span>
+          <h2>Check your tech readiness.</h2>
+          <p>
+            Add dummy free tests for coding, aptitude, web development, Python, AI and cybersecurity.
+            These buttons can later connect to actual tests.
+          </p>
+        </div>
+
+        <div class="test-actions">
+          <a href="#" class="btn btn-secondary dummy-action magnetic">Start Free Test</a>
+          <a href="#programs" class="btn btn-primary magnetic">Explore Programs</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FINAL CTA ================= -->
+    <section class="section final-cta">
+      <div class="container">
+        <div class="cta-card reveal">
+          <div>
+            <span class="section-label">Ready to Build?</span>
+            <h2>Build your future with technology.</h2>
+            <p>
+              Learn technology. Build with technology. Experience technology.
+              Start with programs or explore the VaultofCodes software ecosystem.
+            </p>
+          </div>
+
+          <div class="cta-actions">
+            <a href="#programs" class="btn btn-primary magnetic">Explore Programs</a>
+            <a href="#software" class="btn btn-secondary magnetic">Explore Software</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand">
+          <span class="brand-mark">V</span>
+          <span>VaultofCodes</span>
+        </a>
+
+        <p>
+          A modern EdTech, Software Products and SaaS company helping learners
+          discover, learn, build and launch.
+        </p>
+
+        <div class="social-links">
+          <a href="#" class="dummy-action">LinkedIn</a>
+          <a href="#" class="dummy-action">Instagram</a>
+          <a href="#" class="dummy-action">GitHub</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Programs</h4>
+        <a href="#programs">Web Development</a>
+        <a href="#programs">Python</a>
+        <a href="#programs">AI</a>
+        <a href="#programs">Cybersecurity</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Software</h4>
+        <a href="#software">VaultVerify</a>
+        <a href="#software">VaultCareer</a>
+        <a href="#software">VaultHire</a>
+        <a href="#software">VaultLabs</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="#free-tests">Free Tests</a>
+        <a href="#" class="dummy-action">Blog</a>
+        <a href="#" class="dummy-action">Community</a>
+        <a href="#" class="dummy-action">Support</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="#what">About</a>
+        <a href="#" class="dummy-action">Career</a>
+        <a href="#" class="dummy-action">Contact</a>
+        <a href="#" class="dummy-action">Legal</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2024 VaultofCodes. All rights reserved.</p>
+      <div>
+        <a href="#" class="dummy-action">Privacy Policy</a>
+        <a href="#" class="dummy-action">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
